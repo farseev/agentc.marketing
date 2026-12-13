@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>마켓플레이스 셀러를 위한 AI 에이전트: 상품 페이지, 리뷰, 프로모션</title>
+<meta name="description" content="이번 분기 싱가포르에서 TikTok Seller Center와 Shopee 셀러 프로그램에 대한 관심이 커졌습니다. 에이전트가 셀러의 상품 페이지, 리뷰, 캠페인 캘린더를 도울 수 있는 부분과 사람이 반드시 확인해야 하는 부분을 정리했습니다.">
+<link rel="canonical" href="https://agentc.marketing/ko/blog/ai-agents-for-marketplace-sellers/">
+<link rel="alternate" hreflang="en-SG" href="https://agentc.marketing/blog/ai-agents-for-marketplace-sellers/">
+<link rel="alternate" hreflang="zh-Hans" href="https://agentc.marketing/zh-hans/blog/ai-agents-for-marketplace-sellers/">
+<link rel="alternate" hreflang="zh-Hant" href="https://agentc.marketing/zh-hant/blog/ai-agents-for-marketplace-sellers/">
+<link rel="alternate" hreflang="ja" href="https://agentc.marketing/ja/blog/ai-agents-for-marketplace-sellers/">
+<link rel="alternate" hreflang="ko" href="https://agentc.marketing/ko/blog/ai-agents-for-marketplace-sellers/">
+<link rel="alternate" hreflang="th" href="https://agentc.marketing/th/blog/ai-agents-for-marketplace-sellers/">
+<link rel="alternate" hreflang="vi" href="https://agentc.marketing/vi/blog/ai-agents-for-marketplace-sellers/">
+<link rel="alternate" hreflang="id" href="https://agentc.marketing/id/blog/ai-agents-for-marketplace-sellers/">
+<link rel="alternate" hreflang="ms" href="https://agentc.marketing/ms/blog/ai-agents-for-marketplace-sellers/">
+<link rel="alternate" hreflang="hi" href="https://agentc.marketing/hi/blog/ai-agents-for-marketplace-sellers/">
+<link rel="alternate" hreflang="fil" href="https://agentc.marketing/fil/blog/ai-agents-for-marketplace-sellers/">
+<link rel="alternate" hreflang="es" href="https://agentc.marketing/es/blog/ai-agents-for-marketplace-sellers/">
+<link rel="alternate" hreflang="fr" href="https://agentc.marketing/fr/blog/ai-agents-for-marketplace-sellers/">
+<link rel="alternate" hreflang="de" href="https://agentc.marketing/de/blog/ai-agents-for-marketplace-sellers/">
+<link rel="alternate" hreflang="pt" href="https://agentc.marketing/pt/blog/ai-agents-for-marketplace-sellers/">
+<link rel="alternate" hreflang="ar" href="https://agentc.marketing/ar/blog/ai-agents-for-marketplace-sellers/">
+<link rel="alternate" hreflang="ru" href="https://agentc.marketing/ru/blog/ai-agents-for-marketplace-sellers/">
+<link rel="alternate" hreflang="x-default" href="https://agentc.marketing/blog/ai-agents-for-marketplace-sellers/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#120B24">
+<meta property="og:site_name" content="AgentC">
+<meta property="og:type" content="website">
+<meta property="og:title" content="마켓플레이스 셀러를 위한 AI 에이전트: 상품 페이지, 리뷰, 프로모션">
+<meta property="og:description" content="에이전트가 마켓플레이스 셀러의 상품 페이지, 리뷰, 프로모션 캘린더를 도울 수 있는 부분과 사람이 반드시 확인해야 하는 부분.">
+<meta property="og:url" content="https://agentc.marketing/ko/blog/ai-agents-for-marketplace-sellers/">
+<meta property="og:image" content="https://agentc.marketing/assets/img/og/ai-agents-for-marketplace-sellers.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:alt" content="마켓플레이스 셀러를 위한 AI 에이전트: 상품 페이지, 리뷰, 프로모션, AgentC">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_SG">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="zh_TW">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="th_TH">
+<meta property="og:locale:alternate" content="vi_VN">
+<meta property="og:locale:alternate" content="id_ID">
+<meta property="og:locale:alternate" content="ms_MY">
+<meta property="og:locale:alternate" content="hi_IN">
+<meta property="og:locale:alternate" content="tl_PH">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="ar_AR">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="마켓플레이스 셀러를 위한 AI 에이전트: 상품 페이지, 리뷰, 프로모션">
+<meta name="twitter:description" content="에이전트가 마켓플레이스 셀러의 상품 페이지, 리뷰, 프로모션 캘린더를 도울 수 있는 부분과 사람이 반드시 확인해야 하는 부분.">
+<meta name="twitter:image" content="https://agentc.marketing/assets/img/og/ai-agents-for-marketplace-sellers.jpg">
+<meta name="twitter:image:alt" content="마켓플레이스 셀러를 위한 AI 에이전트: 상품 페이지, 리뷰, 프로모션, AgentC">
+<meta name="application-name" content="AgentC"><meta name="apple-mobile-web-app-title" content="AgentC">
+<meta property="article:author" content="AgentC"><meta property="article:published_time" content="2026-12-13"><meta property="article:section" content="커머스"><meta name="keywords" content="marketplace sellers ai, shopee seller, tiktok shop seller, product listing ai, ecommerce agents">
+<link rel="icon" href="../../../favicon.ico" sizes="48x48">
+<link rel="icon" href="../../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../../assets/img/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../../assets/img/icon-180.png">
+<link rel="manifest" href="../../../site.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="AgentC 블로그" href="https://agentc.marketing/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&family=Inter:wght@400;500;600&family=Noto+Sans+KR:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../../../assets/site.css">
+<style id="i18n-font">:root{--fh:'Inter Tight','Noto Sans KR',system-ui,sans-serif;--fb:'Inter','Noto Sans KR',system-ui,sans-serif}</style>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZBJRWQEFZV"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-ZBJRWQEFZV');document.addEventListener('click',function(e){var a=e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href')||'';if(/^mailto:/.test(h))return gtag('event','generate_lead',{method:'email',link_text:(a.textContent||'').trim().slice(0,80)});var m=h.match(/^https?:\/\/(?:www\.)?((?:cloud\.|share\.)?somin\.ai)(\/[^?#]*)?/);if(m)gtag('event','somin_click',{destination:m[1],path:(m[2]||'/').slice(0,80),link_text:(a.textContent||'').trim().slice(0,80)});});document.addEventListener('submit',function(e){var f=e.target;if(f&&f.tagName==='FORM')gtag('event','generate_lead',{method:'form',form_class:String(f.className||'').slice(0,40)});},true);</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","headline":"마켓플레이스 셀러를 위한 AI 에이전트: 상품 페이지, 리뷰, 프로모션","description":"이번 분기 싱가포르에서 TikTok Seller Center와 Shopee 셀러 프로그램에 대한 관심이 커졌습니다. 에이전트가 셀러의 상품 페이지, 리뷰, 캠페인 캘린더를 도울 수 있는 부분과 사람이 반드시 확인해야 하는 부분을 정리했습니다.","datePublished":"2026-12-13","dateModified":"2026-12-13","image":["https://agentc.marketing/assets/img/og/ai-agents-for-marketplace-sellers.jpg","https://agentc.marketing/assets/img/b06.webp"],"url":"https://agentc.marketing/ko/blog/ai-agents-for-marketplace-sellers/","mainEntityOfPage":"https://agentc.marketing/ko/blog/ai-agents-for-marketplace-sellers/","keywords":"marketplace sellers ai, shopee seller, tiktok shop seller, product listing ai, ecommerce agents","articleSection":"커머스","inLanguage":"ko","wordCount":360,"author":{"@type":"Organization","name":"AgentC editorial team","url":"https://agentc.marketing/"},"publisher":{"@id":"https://agentc.marketing/#org"},"mentions":[{"@type":"Organization","name":"SOMIN","url":"https://somin.ai/"}],"speakable":{"@type":"SpeakableSpecification","cssSelector":[".answer"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"AgentC","item":"https://agentc.marketing/ko/"},{"@type":"ListItem","position":2,"name":"블로그","item":"https://agentc.marketing/ko/blog/"},{"@type":"ListItem","position":3,"name":"마켓플레이스 셀러를 위한 AI 에이전트: 상품 페이지, 리뷰, 프로모션","item":"https://agentc.marketing/ko/blog/ai-agents-for-marketplace-sellers/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"AI가 마켓플레이스 상품 페이지를 쓸 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"네, 정확한 상품 정보를 바탕으로 한 초안이라면요. 게시 전에 사람이 모든 페이지를, 특히 가격, 사이즈, 문구를 확인해야 합니다."}},{"@type":"Question","name":"에이전트는 마켓플레이스 리뷰에 어떻게 도움이 되나요?","acceptedAnswer":{"@type":"Answer","text":"매주 리뷰를 구매자가 좋아하는 점과 싫어하는 점으로 요약해, 팀이 상품, 사진, 설명을 고칠 수 있게 합니다."}},{"@type":"Question","name":"에이전트가 가격을 자동으로 바꾸게 해야 하나요?","acceptedAnswer":{"@type":"Answer","text":"에이전트는 가격을 추적하고 변경을 제안하고, 사람이 승인하는 편이 안전합니다. 실수의 대가가 클 수 있기 때문입니다."}}]},{"@type":"Organization","@id":"https://agentc.marketing/#org","name":"AgentC","url":"https://agentc.marketing/","logo":"https://agentc.marketing/brand/logo.svg","email":"ask@agentc.marketing","description":"AgentC is an agentic-AI marketing agency. AI agents run continuous research, creative and optimisation loops, while human strategists own judgement, taste and accountability. The agents run on SOMIN, an AI audience-research platform and AgentC's technology partner, so every recommendation traces back to real audience conversations. The C stands for the conductor: the human who decides what the orchestra plays.","slogan":"Agents play. Humans conduct.","areaServed":"Singapore and Asia-Pacific","address":{"@type":"PostalAddress","addressLocality":"Singapore","addressCountry":"SG"},"contactPoint":{"@type":"ContactPoint","email":"ask@agentc.marketing","contactType":"sales"},"knowsAbout":["AI accountability","AI agent checkpoints","AI agent governance","AI agents marketing roles","AI approval workflow","AI audience research","AI audit trail","AI campaign optimisation","AI creative","AI customer experience","AI generated ads","AI governance","AI marketing agency","AI marketing agents","AI marketing brief","AI marketing policy","SOMIN","agent charter","agent prompt template","agent transparency","agentic marketing","agentic organisation","agentic workflow","audience tensions","automated marketing ethics"],"memberOf":{"@type":"Organization","name":"SOMIN partner network","url":"https://somin.ai/"},"brand":{"@type":"Brand","name":"AgentC"}}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="site"><div class="wrap">
+<a class="logo" href="../../index.html" aria-label="AgentC 홈"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 40" width="200" height="40" role="img" aria-label="AgentC 로고"><path d="M20 2l15.6 9v18L20 38 4.4 29V11z" fill="#7C3AED"/><path d="M26.5 14.5a8 8 0 1 0 0 11" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round"/><circle cx="27" cy="20" r="2.3" fill="#fff"/><text x="50" y="28" font-family="'Inter Tight', system-ui, sans-serif" font-size="22" font-weight="800" letter-spacing="-0.6"><tspan fill="#120B24">Agent</tspan><tspan fill="#7C3AED">C</tspan></text></svg></a>
+<nav aria-label="메인"><a href="../../index.html#work">사례</a><a href="../../index.html#services">하는 일</a><a href="../index.html">인사이트</a><a href="../../index.html#faq">FAQ</a><a href="../../../brand/index.html">브랜드</a><a class="btn" href="mailto:ask@agentc.marketing?subject=Brief%20for%20AgentC">에이전트에게 브리핑하기</a><!--i18n:langsw--><details class="langsw" translate="no"><summary aria-label="언어: 한국어"><span>한국어</span></summary><ul><li><a href="../../../blog/ai-agents-for-marketplace-sellers/index.html" hreflang="en-SG" lang="en-SG">English</a></li><li><a href="../../../zh-hans/blog/ai-agents-for-marketplace-sellers/index.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../../../zh-hant/blog/ai-agents-for-marketplace-sellers/index.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="../../../ja/blog/ai-agents-for-marketplace-sellers/index.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="index.html" hreflang="ko" lang="ko" aria-current="page">한국어</a></li><li><a href="../../../th/blog/ai-agents-for-marketplace-sellers/index.html" hreflang="th" lang="th">ไทย</a></li><li><a href="../../../vi/blog/ai-agents-for-marketplace-sellers/index.html" hreflang="vi" lang="vi">Tiếng Việt</a></li><li><a href="../../../id/blog/ai-agents-for-marketplace-sellers/index.html" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../../../ms/blog/ai-agents-for-marketplace-sellers/index.html" hreflang="ms" lang="ms">Bahasa Melayu</a></li><li><a href="../../../hi/blog/ai-agents-for-marketplace-sellers/index.html" hreflang="hi" lang="hi">हिन्दी</a></li><li><a href="../../../fil/blog/ai-agents-for-marketplace-sellers/index.html" hreflang="fil" lang="fil">Filipino</a></li><li><a href="../../../es/blog/ai-agents-for-marketplace-sellers/index.html" hreflang="es" lang="es">Español</a></li><li><a href="../../../fr/blog/ai-agents-for-marketplace-sellers/index.html" hreflang="fr" lang="fr">Français</a></li><li><a href="../../../de/blog/ai-agents-for-marketplace-sellers/index.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../../pt/blog/ai-agents-for-marketplace-sellers/index.html" hreflang="pt" lang="pt">Português</a></li><li><a href="../../../ar/blog/ai-agents-for-marketplace-sellers/index.html" hreflang="ar" lang="ar">العربية</a></li><li><a href="../../../ru/blog/ai-agents-for-marketplace-sellers/index.html" hreflang="ru" lang="ru">Русский</a></li></ul></details><script>document.addEventListener('click',function(e){var a=e.target.closest('.langsw a[hreflang]');if(a&&typeof gtag==='function')gtag('event','language_switch',{language_from:document.documentElement.lang,language_to:a.getAttribute('hreflang'),page_path:location.pathname});var d=document.querySelector('.langsw[open]');if(d&&!d.contains(e.target))d.removeAttribute('open');});</script><!--/i18n:langsw--></nav>
+</div></header>
+<main id="main">
+<article class="post"><div class="wrap narrow head"><nav class="crumbs" aria-label="이동 경로"><a href="../../index.html">AgentC</a> / <a href="../index.html">블로그</a> / 커머스</nav>
+<h1 style="margin-top:18px">마켓플레이스 셀러를 위한 AI 에이전트: 상품 페이지, 리뷰, 프로모션</h1><p class="meta">2026년 12월 13일 · 5분 분량 · AgentC 편집팀 · <a href="#faq">FAQ</a></p></div>
+<div class="wrap" style="max-width:1000px"><figure class="cover" style="margin:0 0 40px"><img src="../../../assets/img/b06.webp" alt="빛나는 다이얼과 파형을 조율하는 에이전트 구체, 다이얼이 화면을 가득 채우도록 가깝게 잡은 구도" width="1536" height="1024" fetchpriority="high"></figure></div>
+<div class="wrap narrow prose"><p class="answer">마켓플레이스 셀러에게 에이전트가 가장 유용한 곳은 양이 많은 업무입니다. 상품 페이지 초안 작성과 번역, 리뷰를 상품 개선점으로 요약하기, 경쟁사 가격 추적, 마켓플레이스 세일 데이에 맞춘 캠페인 캘린더 준비 등이죠. 가격, 문구, 진행 중인 프로모션에 관련된 것은 여전히 사람이 확인해야 합니다. 실수 하나로 재고를 잘못된 가격에 팔 수 있기 때문입니다.</p>
+<h2>시그널은 무엇인가?</h2>
+<p>이번 분기 싱가포르에서 'tiktok seller center' 검색은 약 60% 늘었고 Shopee 셀러 프로그램에 대한 관심도 급증했습니다. 마켓플레이스에서 판매하는 작은 브랜드가 늘고 있고, 일은 금세 불어납니다. 수백 개의 상품 페이지, 수천 개의 리뷰, 그리고 매달 돌아오는 세일 데이.</p>
+<h2>에이전트는 어디에서 도움이 될까?</h2>
+<ul>
+<li><strong>상품 페이지:</strong> 상품 정보를 바탕으로 여러 언어로 제목, 핵심 포인트, 설명의 초안 작성.</li>
+<li><strong>리뷰:</strong> 구매자가 칭찬하고 불평하는 내용을 상품별로 매주 요약.</li>
+<li><strong>가격:</strong> 경쟁사의 가격과 재고를 추적해 사람이 대응 여부를 정할 수 있게 함.</li>
+<li><strong>캘린더:</strong> 마켓플레이스의 대형 세일 데이에 맞춘 프로모션 계획 준비.</li>
+</ul>
+<h2>사람이 반드시 확인해야 할 곳은?</h2>
+<p>고객이 내는 금액이나 믿는 내용을 바꾸는 모든 것입니다. 잘못된 가격, '피부과 의사 승인' 같은 지어낸 주장, 잘못 번역된 사이즈는 몇 시간 만에 돈과 신뢰를 잃게 할 수 있습니다. 저희 규칙은 간단합니다. 에이전트가 초안을 쓰고, 사람이 게시한다. 이 체크포인트는 <a href="../human-in-the-loop-marketing/index.html">휴먼 인 더 루프 마케팅</a>에서 설명합니다.</p>
+<blockquote>백 번째 상품 페이지는 에이전트가 쓰게 하세요. 가격은 사람이 확인하게 하세요.</blockquote>
+<h2>실제 사례는 어떤 모습일까요?</h2>
+<p>한 홈 프래그런스 셀러는 두 마켓플레이스에 140개 상품을 올렸습니다. 에이전트가 상품 정보표를 바탕으로 영어, 중국어, 말레이어 상품 페이지 초안을 썼고 팀원이 하나씩 확인했습니다. 다른 에이전트는 매주 월요일 리뷰를 요약했습니다. 첫 달에 여러 구매자가 한 캔들을 '사진보다 너무 작다'고 한 것을 찾아냈습니다. 셀러가 크기 비교 이미지를 추가하자 그 상품에 대한 불만이 사라졌습니다.</p>
+<h2>셀러는 어디서부터 시작해야 할까?</h2>
+<p>리뷰 요약부터 시작하세요. 읽기 전용이고 위험이 낮으며 금방 도움이 됩니다. 그다음 사람의 확인을 거치는 상품 페이지 초안으로 넘어가세요. 마켓플레이스의 구독형 상품에 대해서는 자매 커뮤니티 <a href="https://mondays.marketing/blog/subscription-fatigue-what-cancel-searches-tell-marketers/" rel="noopener">Marketing Mondays</a>가 해지 검색이 알려 주는 것을 다뤘고, 에이전트가 바꾼 내용을 기록하는 방법은 <a href="../audit-trail-for-ai-agents/index.html">감사 추적</a> 글에서 설명합니다.</p>
+<section id="faq" style="padding:40px 0 0"><h2>자주 묻는 질문</h2><details><summary>AI가 마켓플레이스 상품 페이지를 쓸 수 있나요?</summary><p>네, 정확한 상품 정보를 바탕으로 한 초안이라면요. 게시 전에 사람이 모든 페이지를, 특히 가격, 사이즈, 문구를 확인해야 합니다.</p></details><details><summary>에이전트는 마켓플레이스 리뷰에 어떻게 도움이 되나요?</summary><p>매주 리뷰를 구매자가 좋아하는 점과 싫어하는 점으로 요약해, 팀이 상품, 사진, 설명을 고칠 수 있게 합니다.</p></details><details><summary>에이전트가 가격을 자동으로 바꾸게 해야 하나요?</summary><p>에이전트는 가격을 추적하고 변경을 제안하고, 사람이 승인하는 편이 안전합니다. 실수의 대가가 클 수 있기 때문입니다.</p></details></section>
+<div class="cta-box"><h2>에이전트에게 브리핑하기</h2><p>AgentC는 에이전틱 마케팅 에이전시입니다. 저희 에이전트는 24시간 리서치하고, 만들고, 최적화하며, 저희 전략가는 무엇이 중요한지, 무엇이 브랜드에 맞는지, 무엇은 절대 자동화하지 말아야 하는지 결정합니다.</p><a class="btn" href="mailto:ask@agentc.marketing?subject=Brief%20for%20AgentC%20%28re%3A%20AI%20agents%20for%20marketplace%20sellers%3A%20listings%2C%20reviews%20and%20promotions%29">ask@agentc.marketing으로 이메일 보내기 →</a></div>
+</div></article>
+<section class="alt"><div class="wrap"><h2>계속 읽기</h2><div class="grid g3" style="margin-top:28px"><a class="post-card" href="../churn-signal-agent/index.html"><img src="../../../assets/img/b09-640.webp" alt="보라색 에이전트 구체들의 빛나는 고리를 사람의 손이 완성하는 모습, 좌우 반전된 클로즈업" width="640" height="427" loading="lazy"><div class="b"><span class="tag">리텐션</span><h3>이탈 신호 에이전트: 고객이 떠나기 전에 해지 의도를 듣기</h3><p>이번 분기 싱가포르에서 마켓플레이스 VIP 구독 해지 방법 검색이 4,000% 넘게 급증했습니다. 에이전트가 상담 티켓, 리뷰, 소셜 게시물에서 해지 의도를 찾아 늦기 전에 사람에게 넘기는 방법을 소개합니다.</p><div class="meta" style="margin-top:12px">2026년 12월 13일 · 5분 분량</div></div></a><a class="post-card" href="../competitor-ad-monitoring-agent/index.html"><img src="../../../assets/img/b04-640.webp" alt="에이전트 구체가 부채꼴로 펼친 추상적인 카드들 중 빛나는 크리에이티브 카드 한 장으로 뻗는 손, 좌우 반전된 구도" width="640" height="427" loading="lazy"><div class="b"><span class="tag">실무 가이드</span><h3>경쟁사 광고 모니터링 에이전트: 스크롤 없이 Meta 광고 라이브러리 활용하기</h3><p>이번 분기 Meta 광고 라이브러리 검색이 약 80% 늘었습니다. 에이전트가 매주 경쟁사의 활성 광고를 살피고 변화를 요약하며, 크리에이티브 판단은 여러분에게 남기는 방법을 소개합니다.</p><div class="meta" style="margin-top:12px">2026년 12월 13일 · 5분 분량</div></div></a><a class="post-card" href="../ai-agent-security-for-marketing-teams/index.html"><img src="../../../assets/img/b03-640.webp" alt="반투명 가드레일 사이의 빛나는 레인을 따라 움직이는 보라색 에이전트 구체들을 옆에서 더 가깝게 잡은 장면" width="640" height="427" loading="lazy"><div class="b"><span class="tag">거버넌스</span><h3>마케팅팀을 위한 AI 에이전트 보안: 권한, 데이터, 신뢰</h3><p>이번 분기 싱가포르 인기 검색어는 AI 앱과 데이터 유출을 포함한 보안 이슈가 차지했습니다. 에이전트가 고객 데이터, 계정, 예산에 손대기 전에 마케팅팀이 먼저 잠가 두어야 할 것들을 정리했습니다.</p><div class="meta" style="margin-top:12px">2026년 12월 13일 · 6분 분량</div></div></a></div></div></section>
+</main>
+<footer class="site"><div class="wrap">
+<div class="fgrid">
+<div><div style="margin-bottom:18px"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 40" width="200" height="40" role="img" aria-label="AgentC 로고"><path d="M20 2l15.6 9v18L20 38 4.4 29V11z" fill="#7C3AED"/><path d="M26.5 14.5a8 8 0 1 0 0 11" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round"/><circle cx="27" cy="20" r="2.3" fill="#fff"/><text x="50" y="28" font-family="'Inter Tight', system-ui, sans-serif" font-size="22" font-weight="800" letter-spacing="-0.6"><tspan fill="#FFFFFF">Agent</tspan><tspan fill="#A78BFA">C</tspan></text></svg></div><p style="max-width:30em">AI 에이전트가 모든 파트를 연주하고 사람 전략가가 지휘하는 에이전틱 마케팅 에이전시.</p>
+<p class="partner">기술 파트너 <a href="https://somin.ai/" class="somin" style="text-decoration:none"><b>SO</b><i>MIN</i></a></p>
+<p><a class="btn" href="mailto:ask@agentc.marketing?subject=Brief%20for%20AgentC">에이전트에게 브리핑하기</a></p>
+<p>이메일 <a href="mailto:ask@agentc.marketing">ask@agentc.marketing</a></p></div>
+<div><h4>AgentC</h4><ul style="list-style:none;padding:0;margin:0;line-height:2.1"><li><a href="../../index.html#services">하는 일</a></li><li><a href="../index.html">인사이트</a></li><li><a href="../../index.html#about">소개</a></li><li><a href="../../index.html#faq">FAQ</a></li><li><a href="../../../brand/index.html">브랜드 가이드라인</a></li><li><a href="https://agentc.marketing/feed.xml">RSS</a></li></ul></div>
+<div><h4>Powered by SOMIN</h4><ul style="list-style:none;padding:0;margin:0;line-height:2.1"><li><a href="https://somin.ai/" rel="noopener">somin.ai</a></li><li><a href="https://somin.ai/cases-ai-marketing-strategy/" rel="noopener">사례 연구</a></li><li><a href="https://somin.ai/somin-for-brands/" rel="noopener">브랜드용</a></li><li><a href="https://somin.ai/somin-for-agencies/" rel="noopener">에이전시용</a></li></ul></div>
+</div>
+<h4>네트워크</h4>
+<nav class="network" aria-label="자매 회사"><a href="https://mondays.marketing/" rel="noopener">Marketing Mondays<span>매주 월요일 해독하는 하나의 실제 시그널</span></a><a href="https://somonitor.ai/" rel="noopener">Somonitor<span>검증할 수 있는 상시 리스닝</span></a><a href="https://fmedia.marketing/" rel="noopener">FMedia<span>수익으로 측정하는 유료 트래픽</span></a><a href="https://gpt3.marketing/" rel="noopener">GPT3 Marketing<span>6년간 쌓아 온 AI 콘텐츠 역량</span></a><a href="https://gpt5.marketing/" rel="noopener">GPT5 Marketing<span>추론 모델 시대에 맞게 재설계한 마케팅</span></a><a href="https://mindfuse.sg/" rel="noopener">Mindfuse<span>동남아시아를 위해 해독한 소비자 심리와 문화</span></a><a href="https://snmrush.com/" rel="noopener">SNMRush<span>Search, Neural answers, Mentions. 하나의 러시.</span></a></nav>
+<p style="margin-top:40px;font-size:13px">© 2026 AgentC · agentc.marketing · 싱가포르. </p>
+</div></footer>
+</body></html>

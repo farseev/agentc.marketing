@@ -1,15 +1,27 @@
 {
 "/ar/": [
-"f6ac72d719",
-"2026-11-08"
+"dc3ba41f20",
+"2026-12-13"
 ],
 "/ar/blog/": [
-"53a2a3c01f",
-"2026-11-08"
+"5ad7cd1418",
+"2026-12-13"
+],
+"/ar/blog/ai-agent-security-for-marketing-teams/": [
+"32afba7940",
+"2026-12-13"
 ],
 "/ar/blog/ai-agents-audience-research/": [
 "baeb53123d",
 "2026-11-08"
+],
+"/ar/blog/ai-agents-for-marketplace-sellers/": [
+"6774c9e7fa",
+"2026-12-13"
+],
+"/ar/blog/ai-agents-in-marketing-2027-what-works/": [
+"88d60170e6",
+"2026-12-13"
 ],
 "/ar/blog/ai-creative-needs-a-human-edit/": [
 "a7d786ad82",
@@ -19,9 +31,33 @@
 "65f8bf2bdf",
 "2026-11-08"
 ],
+"/ar/blog/ai-search-visibility-agent-audit/": [
+"f56679ceac",
+"2026-12-13"
+],
 "/ar/blog/audit-trail-for-ai-agents/": [
 "7a334b38b1",
 "2026-11-08"
+],
+"/ar/blog/brand-monitoring-agents/": [
+"3a39718ba9",
+"2026-12-13"
+],
+"/ar/blog/churn-signal-agent/": [
+"e5eba96682",
+"2026-12-13"
+],
+"/ar/blog/competitor-ad-monitoring-agent/": [
+"43efd5252d",
+"2026-12-13"
+],
+"/ar/blog/creator-vetting-agent/": [
+"431bbb8e78",
+"2026-12-13"
+],
+"/ar/blog/first-90-days-with-marketing-agents/": [
+"2d25abdabb",
+"2026-12-13"
 ],
 "/ar/blog/future-marketing-org-agents/": [
 "86275dd063",
@@ -43,21 +79,37 @@
 "05cd5bd7f2",
 "2026-11-08"
 ],
+"/ar/blog/marketing-engineer-vs-conductor/": [
+"aeeb075ddf",
+"2026-12-13"
+],
 "/ar/blog/what-is-agentic-marketing/": [
 "08dcc5a2fe",
 "2026-11-08"
 ],
 "/de/": [
-"a2925f5646",
-"2026-11-08"
+"311107a076",
+"2026-12-13"
 ],
 "/de/blog/": [
-"f356883257",
-"2026-11-08"
+"52cbe4a293",
+"2026-12-13"
+],
+"/de/blog/ai-agent-security-for-marketing-teams/": [
+"1973fbe787",
+"2026-12-13"
 ],
 "/de/blog/ai-agents-audience-research/": [
 "d7f30628df",
 "2026-11-08"
+],
+"/de/blog/ai-agents-for-marketplace-sellers/": [
+"41a8366989",
+"2026-12-13"
+],
+"/de/blog/ai-agents-in-marketing-2027-what-works/": [
+"b78386009d",
+"2026-12-13"
 ],
 "/de/blog/ai-creative-needs-a-human-edit/": [
 "cbf5b23cbe",
@@ -67,9 +119,33 @@
 "48859d86fd",
 "2026-11-08"
 ],
+"/de/blog/ai-search-visibility-agent-audit/": [
+"ea748f0611",
+"2026-12-13"
+],
 "/de/blog/audit-trail-for-ai-agents/": [
 "b5cb0b6e6d",
 "2026-11-08"
+],
+"/de/blog/brand-monitoring-agents/": [
+"0f2eb7437c",
+"2026-12-13"
+],
+"/de/blog/churn-signal-agent/": [
+"de7b2f3bd0",
+"2026-12-13"
+],
+"/de/blog/competitor-ad-monitoring-agent/": [
+"f019d2565e",
+"2026-12-13"
+],
+"/de/blog/creator-vetting-agent/": [
+"5c87d3f641",
+"2026-12-13"
+],
+"/de/blog/first-90-days-with-marketing-agents/": [
+"051769ef3d",
+"2026-12-13"
 ],
 "/de/blog/future-marketing-org-agents/": [
 "dc06c2319c",
@@ -91,21 +167,37 @@
 "c2dce7b95e",
 "2026-11-08"
 ],
+"/de/blog/marketing-engineer-vs-conductor/": [
+"1a1b05fbd9",
+"2026-12-13"
+],
 "/de/blog/what-is-agentic-marketing/": [
 "a696883dd8",
 "2026-11-08"
 ],
 "/es/": [
-"2f2b8bd83c",
-"2026-11-08"
+"ae976c84ec",
+"2026-12-13"
 ],
 "/es/blog/": [
-"50c7825668",
-"2026-11-08"
+"052f26941b",
+"2026-12-13"
+],
+"/es/blog/ai-agent-security-for-marketing-teams/": [
+"a18839c3ed",
+"2026-12-13"
 ],
 "/es/blog/ai-agents-audience-research/": [
 "5fb829d10c",
 "2026-11-08"
+],
+"/es/blog/ai-agents-for-marketplace-sellers/": [
+"3f4d6c3f27",
+"2026-12-13"
+],
+"/es/blog/ai-agents-in-marketing-2027-what-works/": [
+"324f02b7f3",
+"2026-12-13"
 ],
 "/es/blog/ai-creative-needs-a-human-edit/": [
 "cd3d2d0858",
@@ -115,9 +207,33 @@
 "f551013d59",
 "2026-11-08"
 ],
+"/es/blog/ai-search-visibility-agent-audit/": [
+"bf77274640",
+"2026-12-13"
+],
 "/es/blog/audit-trail-for-ai-agents/": [
 "da768cd046",
 "2026-11-08"
+],
+"/es/blog/brand-monitoring-agents/": [
+"7ada0a29a8",
+"2026-12-13"
+],
+"/es/blog/churn-signal-agent/": [
+"b40beda9ee",
+"2026-12-13"
+],
+"/es/blog/competitor-ad-monitoring-agent/": [
+"76003c2131",
+"2026-12-13"
+],
+"/es/blog/creator-vetting-agent/": [
+"a2cea72c87",
+"2026-12-13"
+],
+"/es/blog/first-90-days-with-marketing-agents/": [
+"3a8e0bb86c",
+"2026-12-13"
 ],
 "/es/blog/future-marketing-org-agents/": [
 "e0b4ecb43d",
@@ -139,21 +255,37 @@
 "9c239b9279",
 "2026-11-08"
 ],
+"/es/blog/marketing-engineer-vs-conductor/": [
+"ec0f8cbf03",
+"2026-12-13"
+],
 "/es/blog/what-is-agentic-marketing/": [
 "9632d1c96f",
 "2026-11-08"
 ],
 "/fil/": [
-"1438b9a80c",
-"2026-11-08"
+"f031cf59f7",
+"2026-12-13"
 ],
 "/fil/blog/": [
-"76919fb072",
-"2026-11-08"
+"8537c4955b",
+"2026-12-13"
+],
+"/fil/blog/ai-agent-security-for-marketing-teams/": [
+"effc01f40c",
+"2026-12-13"
 ],
 "/fil/blog/ai-agents-audience-research/": [
 "312241e5f3",
 "2026-11-08"
+],
+"/fil/blog/ai-agents-for-marketplace-sellers/": [
+"b178f3ff40",
+"2026-12-13"
+],
+"/fil/blog/ai-agents-in-marketing-2027-what-works/": [
+"36d1d2bd38",
+"2026-12-13"
 ],
 "/fil/blog/ai-creative-needs-a-human-edit/": [
 "66144a3780",
@@ -163,9 +295,33 @@
 "c640bf005f",
 "2026-11-08"
 ],
+"/fil/blog/ai-search-visibility-agent-audit/": [
+"72e7459f9b",
+"2026-12-13"
+],
 "/fil/blog/audit-trail-for-ai-agents/": [
 "bb06ff653b",
 "2026-11-08"
+],
+"/fil/blog/brand-monitoring-agents/": [
+"32d70a0505",
+"2026-12-13"
+],
+"/fil/blog/churn-signal-agent/": [
+"3968f40155",
+"2026-12-13"
+],
+"/fil/blog/competitor-ad-monitoring-agent/": [
+"5ddebd195f",
+"2026-12-13"
+],
+"/fil/blog/creator-vetting-agent/": [
+"4b697a1c4f",
+"2026-12-13"
+],
+"/fil/blog/first-90-days-with-marketing-agents/": [
+"7485b2e567",
+"2026-12-13"
 ],
 "/fil/blog/future-marketing-org-agents/": [
 "8c21274985",
@@ -187,21 +343,37 @@
 "c52f0a7dbe",
 "2026-11-08"
 ],
+"/fil/blog/marketing-engineer-vs-conductor/": [
+"c6428a2e11",
+"2026-12-13"
+],
 "/fil/blog/what-is-agentic-marketing/": [
 "f023fd417e",
 "2026-11-08"
 ],
 "/fr/": [
-"988047d7ba",
-"2026-11-08"
+"3e0f7cd08d",
+"2026-12-13"
 ],
 "/fr/blog/": [
-"b7cf55299e",
-"2026-11-08"
+"f9df768d8c",
+"2026-12-13"
+],
+"/fr/blog/ai-agent-security-for-marketing-teams/": [
+"8a346ab373",
+"2026-12-13"
 ],
 "/fr/blog/ai-agents-audience-research/": [
 "ea1e8349d3",
 "2026-11-08"
+],
+"/fr/blog/ai-agents-for-marketplace-sellers/": [
+"e608e3469d",
+"2026-12-13"
+],
+"/fr/blog/ai-agents-in-marketing-2027-what-works/": [
+"6bffd5dee2",
+"2026-12-13"
 ],
 "/fr/blog/ai-creative-needs-a-human-edit/": [
 "0c06695306",
@@ -211,9 +383,33 @@
 "7d3defd17c",
 "2026-11-08"
 ],
+"/fr/blog/ai-search-visibility-agent-audit/": [
+"feb7b50b98",
+"2026-12-13"
+],
 "/fr/blog/audit-trail-for-ai-agents/": [
 "5423d3ad66",
 "2026-11-08"
+],
+"/fr/blog/brand-monitoring-agents/": [
+"0907723aa0",
+"2026-12-13"
+],
+"/fr/blog/churn-signal-agent/": [
+"975f9f8dd7",
+"2026-12-13"
+],
+"/fr/blog/competitor-ad-monitoring-agent/": [
+"2dbab27c6e",
+"2026-12-13"
+],
+"/fr/blog/creator-vetting-agent/": [
+"e189978cd6",
+"2026-12-13"
+],
+"/fr/blog/first-90-days-with-marketing-agents/": [
+"e34c3c1e8d",
+"2026-12-13"
 ],
 "/fr/blog/future-marketing-org-agents/": [
 "b81abaab8d",
@@ -235,21 +431,37 @@
 "62b11b9acd",
 "2026-11-08"
 ],
+"/fr/blog/marketing-engineer-vs-conductor/": [
+"57f79d0936",
+"2026-12-13"
+],
 "/fr/blog/what-is-agentic-marketing/": [
 "172fad51b5",
 "2026-11-08"
 ],
 "/hi/": [
-"1f72d2debb",
-"2026-11-08"
+"4b89f39428",
+"2026-12-13"
 ],
 "/hi/blog/": [
-"e92eb62fcc",
-"2026-11-08"
+"c6faf89f33",
+"2026-12-13"
+],
+"/hi/blog/ai-agent-security-for-marketing-teams/": [
+"a177bec197",
+"2026-12-13"
 ],
 "/hi/blog/ai-agents-audience-research/": [
 "ae5535e7a8",
 "2026-11-08"
+],
+"/hi/blog/ai-agents-for-marketplace-sellers/": [
+"12376c1ba6",
+"2026-12-13"
+],
+"/hi/blog/ai-agents-in-marketing-2027-what-works/": [
+"5ff4c9c035",
+"2026-12-13"
 ],
 "/hi/blog/ai-creative-needs-a-human-edit/": [
 "fb453e65a1",
@@ -259,9 +471,33 @@
 "dbec26b065",
 "2026-11-08"
 ],
+"/hi/blog/ai-search-visibility-agent-audit/": [
+"c6b54547c8",
+"2026-12-13"
+],
 "/hi/blog/audit-trail-for-ai-agents/": [
 "98cf427c68",
 "2026-11-08"
+],
+"/hi/blog/brand-monitoring-agents/": [
+"4d458772f8",
+"2026-12-13"
+],
+"/hi/blog/churn-signal-agent/": [
+"2fa1b699c5",
+"2026-12-13"
+],
+"/hi/blog/competitor-ad-monitoring-agent/": [
+"85d5b7b545",
+"2026-12-13"
+],
+"/hi/blog/creator-vetting-agent/": [
+"0a915f8d7e",
+"2026-12-13"
+],
+"/hi/blog/first-90-days-with-marketing-agents/": [
+"b9d88150be",
+"2026-12-13"
 ],
 "/hi/blog/future-marketing-org-agents/": [
 "61711dec00",
@@ -283,21 +519,37 @@
 "46e65e92d0",
 "2026-11-08"
 ],
+"/hi/blog/marketing-engineer-vs-conductor/": [
+"de750ba0fd",
+"2026-12-13"
+],
 "/hi/blog/what-is-agentic-marketing/": [
 "e5c5826907",
 "2026-11-08"
 ],
 "/id/": [
-"cf7c84396b",
-"2026-11-08"
+"8fdafb5a27",
+"2026-12-13"
 ],
 "/id/blog/": [
-"69f190d68d",
-"2026-11-08"
+"324a73d207",
+"2026-12-13"
+],
+"/id/blog/ai-agent-security-for-marketing-teams/": [
+"49d69708c0",
+"2026-12-13"
 ],
 "/id/blog/ai-agents-audience-research/": [
 "80d643def7",
 "2026-11-08"
+],
+"/id/blog/ai-agents-for-marketplace-sellers/": [
+"30442de79f",
+"2026-12-13"
+],
+"/id/blog/ai-agents-in-marketing-2027-what-works/": [
+"3e6b94301e",
+"2026-12-13"
 ],
 "/id/blog/ai-creative-needs-a-human-edit/": [
 "419adc18ac",
@@ -307,9 +559,33 @@
 "623dd90a4d",
 "2026-11-08"
 ],
+"/id/blog/ai-search-visibility-agent-audit/": [
+"42aed37d97",
+"2026-12-13"
+],
 "/id/blog/audit-trail-for-ai-agents/": [
 "fb3f0d6870",
 "2026-11-08"
+],
+"/id/blog/brand-monitoring-agents/": [
+"c80c3821e0",
+"2026-12-13"
+],
+"/id/blog/churn-signal-agent/": [
+"477b867154",
+"2026-12-13"
+],
+"/id/blog/competitor-ad-monitoring-agent/": [
+"406c5cf187",
+"2026-12-13"
+],
+"/id/blog/creator-vetting-agent/": [
+"d23b56ab95",
+"2026-12-13"
+],
+"/id/blog/first-90-days-with-marketing-agents/": [
+"71a2652598",
+"2026-12-13"
 ],
 "/id/blog/future-marketing-org-agents/": [
 "7f47a82187",
@@ -331,21 +607,37 @@
 "dbfb8972b1",
 "2026-11-08"
 ],
+"/id/blog/marketing-engineer-vs-conductor/": [
+"9918b35ff8",
+"2026-12-13"
+],
 "/id/blog/what-is-agentic-marketing/": [
 "34e63abe61",
 "2026-11-08"
 ],
 "/ja/": [
-"64f8ea5d92",
-"2026-11-08"
+"88927360c8",
+"2026-12-13"
 ],
 "/ja/blog/": [
-"5d9ae33c61",
-"2026-11-08"
+"92dec4f6d3",
+"2026-12-13"
+],
+"/ja/blog/ai-agent-security-for-marketing-teams/": [
+"03e094f561",
+"2026-12-13"
 ],
 "/ja/blog/ai-agents-audience-research/": [
 "6d152571f7",
 "2026-11-08"
+],
+"/ja/blog/ai-agents-for-marketplace-sellers/": [
+"5832c813e2",
+"2026-12-13"
+],
+"/ja/blog/ai-agents-in-marketing-2027-what-works/": [
+"3ab4bbb405",
+"2026-12-13"
 ],
 "/ja/blog/ai-creative-needs-a-human-edit/": [
 "9ede12a49c",
@@ -355,9 +647,33 @@
 "4b4331a67a",
 "2026-11-08"
 ],
+"/ja/blog/ai-search-visibility-agent-audit/": [
+"f6f180c6a3",
+"2026-12-13"
+],
 "/ja/blog/audit-trail-for-ai-agents/": [
 "e8fe1ca25d",
 "2026-11-08"
+],
+"/ja/blog/brand-monitoring-agents/": [
+"499485d05e",
+"2026-12-13"
+],
+"/ja/blog/churn-signal-agent/": [
+"49998cc5c7",
+"2026-12-13"
+],
+"/ja/blog/competitor-ad-monitoring-agent/": [
+"b96ab6dbac",
+"2026-12-13"
+],
+"/ja/blog/creator-vetting-agent/": [
+"846d0976f3",
+"2026-12-13"
+],
+"/ja/blog/first-90-days-with-marketing-agents/": [
+"45d64f5746",
+"2026-12-13"
 ],
 "/ja/blog/future-marketing-org-agents/": [
 "f926911eb8",
@@ -379,21 +695,37 @@
 "e164b2fffa",
 "2026-11-08"
 ],
+"/ja/blog/marketing-engineer-vs-conductor/": [
+"6512c837ee",
+"2026-12-13"
+],
 "/ja/blog/what-is-agentic-marketing/": [
 "c53165ff59",
 "2026-11-08"
 ],
 "/ko/": [
-"f1103a23da",
-"2026-11-08"
+"9cab762806",
+"2026-12-13"
 ],
 "/ko/blog/": [
-"4524187fdc",
-"2026-11-08"
+"665881c3d2",
+"2026-12-13"
+],
+"/ko/blog/ai-agent-security-for-marketing-teams/": [
+"0a12c779ff",
+"2026-12-13"
 ],
 "/ko/blog/ai-agents-audience-research/": [
 "973c32d4c8",
 "2026-11-08"
+],
+"/ko/blog/ai-agents-for-marketplace-sellers/": [
+"a04118e4f8",
+"2026-12-13"
+],
+"/ko/blog/ai-agents-in-marketing-2027-what-works/": [
+"1e605c2b0c",
+"2026-12-13"
 ],
 "/ko/blog/ai-creative-needs-a-human-edit/": [
 "563708bb32",
@@ -403,9 +735,33 @@
 "927c59b967",
 "2026-11-08"
 ],
+"/ko/blog/ai-search-visibility-agent-audit/": [
+"e454e90c7f",
+"2026-12-13"
+],
 "/ko/blog/audit-trail-for-ai-agents/": [
 "0e8b7ad9be",
 "2026-11-08"
+],
+"/ko/blog/brand-monitoring-agents/": [
+"7a7ee95d2e",
+"2026-12-13"
+],
+"/ko/blog/churn-signal-agent/": [
+"a75dfa505c",
+"2026-12-13"
+],
+"/ko/blog/competitor-ad-monitoring-agent/": [
+"d6d36fe60d",
+"2026-12-13"
+],
+"/ko/blog/creator-vetting-agent/": [
+"e5bca71ac0",
+"2026-12-13"
+],
+"/ko/blog/first-90-days-with-marketing-agents/": [
+"60c543c582",
+"2026-12-13"
 ],
 "/ko/blog/future-marketing-org-agents/": [
 "85ee56ce95",
@@ -427,21 +783,37 @@
 "a28ef00cad",
 "2026-11-08"
 ],
+"/ko/blog/marketing-engineer-vs-conductor/": [
+"782b04871f",
+"2026-12-13"
+],
 "/ko/blog/what-is-agentic-marketing/": [
 "a9bc027cc2",
 "2026-11-08"
 ],
 "/ms/": [
-"b4bd885018",
-"2026-11-08"
+"b1e6a27595",
+"2026-12-13"
 ],
 "/ms/blog/": [
-"3351a761a1",
-"2026-11-08"
+"e975187d17",
+"2026-12-13"
+],
+"/ms/blog/ai-agent-security-for-marketing-teams/": [
+"fced63f969",
+"2026-12-13"
 ],
 "/ms/blog/ai-agents-audience-research/": [
 "210886eb1f",
 "2026-11-08"
+],
+"/ms/blog/ai-agents-for-marketplace-sellers/": [
+"3b4735b23d",
+"2026-12-13"
+],
+"/ms/blog/ai-agents-in-marketing-2027-what-works/": [
+"fb2ffc9b8a",
+"2026-12-13"
 ],
 "/ms/blog/ai-creative-needs-a-human-edit/": [
 "9a04cd6546",
@@ -451,9 +823,33 @@
 "18f73175d2",
 "2026-11-08"
 ],
+"/ms/blog/ai-search-visibility-agent-audit/": [
+"8294d7060f",
+"2026-12-13"
+],
 "/ms/blog/audit-trail-for-ai-agents/": [
 "433cb54ab4",
 "2026-11-08"
+],
+"/ms/blog/brand-monitoring-agents/": [
+"877ba82fcb",
+"2026-12-13"
+],
+"/ms/blog/churn-signal-agent/": [
+"87a11c7e03",
+"2026-12-13"
+],
+"/ms/blog/competitor-ad-monitoring-agent/": [
+"5343361cfe",
+"2026-12-13"
+],
+"/ms/blog/creator-vetting-agent/": [
+"c8ff7cdcdc",
+"2026-12-13"
+],
+"/ms/blog/first-90-days-with-marketing-agents/": [
+"94f60ed00e",
+"2026-12-13"
 ],
 "/ms/blog/future-marketing-org-agents/": [
 "c8fe804e92",
@@ -475,21 +871,37 @@
 "b0e1046349",
 "2026-11-08"
 ],
+"/ms/blog/marketing-engineer-vs-conductor/": [
+"d96da7ad6f",
+"2026-12-13"
+],
 "/ms/blog/what-is-agentic-marketing/": [
 "fcb8c2ccb8",
 "2026-11-08"
 ],
 "/pt/": [
-"9f69686f90",
-"2026-11-08"
+"b70d34b80e",
+"2026-12-13"
 ],
 "/pt/blog/": [
-"7e6a9ca7fa",
-"2026-11-08"
+"cad9ed5c25",
+"2026-12-13"
+],
+"/pt/blog/ai-agent-security-for-marketing-teams/": [
+"a3ba0caef3",
+"2026-12-13"
 ],
 "/pt/blog/ai-agents-audience-research/": [
 "da950077e4",
 "2026-11-08"
+],
+"/pt/blog/ai-agents-for-marketplace-sellers/": [
+"25f34ee206",
+"2026-12-13"
+],
+"/pt/blog/ai-agents-in-marketing-2027-what-works/": [
+"a858f6019a",
+"2026-12-13"
 ],
 "/pt/blog/ai-creative-needs-a-human-edit/": [
 "92e43d8710",
@@ -499,9 +911,33 @@
 "1be3358ef4",
 "2026-11-08"
 ],
+"/pt/blog/ai-search-visibility-agent-audit/": [
+"d12803ff49",
+"2026-12-13"
+],
 "/pt/blog/audit-trail-for-ai-agents/": [
 "ed01ed790a",
 "2026-11-08"
+],
+"/pt/blog/brand-monitoring-agents/": [
+"270d72e06a",
+"2026-12-13"
+],
+"/pt/blog/churn-signal-agent/": [
+"3705a686b5",
+"2026-12-13"
+],
+"/pt/blog/competitor-ad-monitoring-agent/": [
+"40705fbf5e",
+"2026-12-13"
+],
+"/pt/blog/creator-vetting-agent/": [
+"312379e729",
+"2026-12-13"
+],
+"/pt/blog/first-90-days-with-marketing-agents/": [
+"1b3a472cbf",
+"2026-12-13"
 ],
 "/pt/blog/future-marketing-org-agents/": [
 "f22f91ceb9",
@@ -523,21 +959,37 @@
 "04758d66cb",
 "2026-11-08"
 ],
+"/pt/blog/marketing-engineer-vs-conductor/": [
+"3720b54d4b",
+"2026-12-13"
+],
 "/pt/blog/what-is-agentic-marketing/": [
 "af4f8a9f04",
 "2026-11-08"
 ],
 "/ru/": [
-"850d72d7d1",
-"2026-11-08"
+"8e86eae8ec",
+"2026-12-13"
 ],
 "/ru/blog/": [
-"408d9eadb1",
-"2026-11-08"
+"3c4c8cedb0",
+"2026-12-13"
+],
+"/ru/blog/ai-agent-security-for-marketing-teams/": [
+"7eee39b1f5",
+"2026-12-13"
 ],
 "/ru/blog/ai-agents-audience-research/": [
 "d4dba07ce0",
 "2026-11-08"
+],
+"/ru/blog/ai-agents-for-marketplace-sellers/": [
+"0d23e7b36b",
+"2026-12-13"
+],
+"/ru/blog/ai-agents-in-marketing-2027-what-works/": [
+"7531c1972a",
+"2026-12-13"
 ],
 "/ru/blog/ai-creative-needs-a-human-edit/": [
 "f0a46ded50",
@@ -547,9 +999,33 @@
 "ad97448446",
 "2026-11-08"
 ],
+"/ru/blog/ai-search-visibility-agent-audit/": [
+"dfdd166c00",
+"2026-12-13"
+],
 "/ru/blog/audit-trail-for-ai-agents/": [
 "544c14cd2f",
 "2026-11-08"
+],
+"/ru/blog/brand-monitoring-agents/": [
+"92981526f7",
+"2026-12-13"
+],
+"/ru/blog/churn-signal-agent/": [
+"dcc80cf38e",
+"2026-12-13"
+],
+"/ru/blog/competitor-ad-monitoring-agent/": [
+"895095a711",
+"2026-12-13"
+],
+"/ru/blog/creator-vetting-agent/": [
+"1e3813ba53",
+"2026-12-13"
+],
+"/ru/blog/first-90-days-with-marketing-agents/": [
+"39868fc1fd",
+"2026-12-13"
 ],
 "/ru/blog/future-marketing-org-agents/": [
 "6082ccf47b",
@@ -571,21 +1047,37 @@
 "046e0dcf8d",
 "2026-11-08"
 ],
+"/ru/blog/marketing-engineer-vs-conductor/": [
+"3be34d93fd",
+"2026-12-13"
+],
 "/ru/blog/what-is-agentic-marketing/": [
 "970b9aae45",
 "2026-11-08"
 ],
 "/th/": [
-"5d77fcfa90",
-"2026-11-08"
+"6f085039f1",
+"2026-12-13"
 ],
 "/th/blog/": [
-"7ade11081d",
-"2026-11-08"
+"6439e2b8fb",
+"2026-12-13"
+],
+"/th/blog/ai-agent-security-for-marketing-teams/": [
+"2dc32b3cd0",
+"2026-12-13"
 ],
 "/th/blog/ai-agents-audience-research/": [
 "22c439b48d",
 "2026-11-08"
+],
+"/th/blog/ai-agents-for-marketplace-sellers/": [
+"41cf2ffb58",
+"2026-12-13"
+],
+"/th/blog/ai-agents-in-marketing-2027-what-works/": [
+"2623b0fc0a",
+"2026-12-13"
 ],
 "/th/blog/ai-creative-needs-a-human-edit/": [
 "3d95c72163",
@@ -595,9 +1087,33 @@
 "15d1cf996c",
 "2026-11-08"
 ],
+"/th/blog/ai-search-visibility-agent-audit/": [
+"e431c08574",
+"2026-12-13"
+],
 "/th/blog/audit-trail-for-ai-agents/": [
 "2ce977f13f",
 "2026-11-08"
+],
+"/th/blog/brand-monitoring-agents/": [
+"ea17148ec7",
+"2026-12-13"
+],
+"/th/blog/churn-signal-agent/": [
+"7ea0011020",
+"2026-12-13"
+],
+"/th/blog/competitor-ad-monitoring-agent/": [
+"d74ac6dbd9",
+"2026-12-13"
+],
+"/th/blog/creator-vetting-agent/": [
+"05ac54789c",
+"2026-12-13"
+],
+"/th/blog/first-90-days-with-marketing-agents/": [
+"c9147f1888",
+"2026-12-13"
 ],
 "/th/blog/future-marketing-org-agents/": [
 "2d38528a90",
@@ -619,21 +1135,37 @@
 "0f79792c73",
 "2026-11-08"
 ],
+"/th/blog/marketing-engineer-vs-conductor/": [
+"ef328f9508",
+"2026-12-13"
+],
 "/th/blog/what-is-agentic-marketing/": [
 "696d7cf763",
 "2026-11-08"
 ],
 "/vi/": [
-"a03a50772c",
-"2026-11-08"
+"229ef9be6c",
+"2026-12-13"
 ],
 "/vi/blog/": [
-"a2cd0e3f92",
-"2026-11-08"
+"a6050f5fe2",
+"2026-12-13"
+],
+"/vi/blog/ai-agent-security-for-marketing-teams/": [
+"04f12a8166",
+"2026-12-13"
 ],
 "/vi/blog/ai-agents-audience-research/": [
 "3466ac00bd",
 "2026-11-08"
+],
+"/vi/blog/ai-agents-for-marketplace-sellers/": [
+"15af6c6bf3",
+"2026-12-13"
+],
+"/vi/blog/ai-agents-in-marketing-2027-what-works/": [
+"01428c30ee",
+"2026-12-13"
 ],
 "/vi/blog/ai-creative-needs-a-human-edit/": [
 "9b0700d468",
@@ -643,9 +1175,33 @@
 "2b45ef3fca",
 "2026-11-08"
 ],
+"/vi/blog/ai-search-visibility-agent-audit/": [
+"ac8ec60dd4",
+"2026-12-13"
+],
 "/vi/blog/audit-trail-for-ai-agents/": [
 "e7f300c05e",
 "2026-11-08"
+],
+"/vi/blog/brand-monitoring-agents/": [
+"b9b85579f9",
+"2026-12-13"
+],
+"/vi/blog/churn-signal-agent/": [
+"3194058b4f",
+"2026-12-13"
+],
+"/vi/blog/competitor-ad-monitoring-agent/": [
+"fe76f7a198",
+"2026-12-13"
+],
+"/vi/blog/creator-vetting-agent/": [
+"8317b745ca",
+"2026-12-13"
+],
+"/vi/blog/first-90-days-with-marketing-agents/": [
+"fc92306143",
+"2026-12-13"
 ],
 "/vi/blog/future-marketing-org-agents/": [
 "28a59c3b6e",
@@ -667,21 +1223,37 @@
 "6acc1d6274",
 "2026-11-08"
 ],
+"/vi/blog/marketing-engineer-vs-conductor/": [
+"13e33a9c6c",
+"2026-12-13"
+],
 "/vi/blog/what-is-agentic-marketing/": [
 "b8c0513416",
 "2026-11-08"
 ],
 "/zh-hans/": [
-"04adf16916",
-"2026-11-08"
+"8957e72c73",
+"2026-12-13"
 ],
 "/zh-hans/blog/": [
-"262540ce2a",
-"2026-11-08"
+"4ec15e1274",
+"2026-12-13"
+],
+"/zh-hans/blog/ai-agent-security-for-marketing-teams/": [
+"95ca906c98",
+"2026-12-13"
 ],
 "/zh-hans/blog/ai-agents-audience-research/": [
 "66e813b371",
 "2026-11-08"
+],
+"/zh-hans/blog/ai-agents-for-marketplace-sellers/": [
+"dffafcd232",
+"2026-12-13"
+],
+"/zh-hans/blog/ai-agents-in-marketing-2027-what-works/": [
+"e25e7aaf55",
+"2026-12-13"
 ],
 "/zh-hans/blog/ai-creative-needs-a-human-edit/": [
 "a30411ffcc",
@@ -691,9 +1263,33 @@
 "25e9f58a34",
 "2026-11-08"
 ],
+"/zh-hans/blog/ai-search-visibility-agent-audit/": [
+"a29b2e7a61",
+"2026-12-13"
+],
 "/zh-hans/blog/audit-trail-for-ai-agents/": [
 "e6bada7ea0",
 "2026-11-08"
+],
+"/zh-hans/blog/brand-monitoring-agents/": [
+"1439bc8c31",
+"2026-12-13"
+],
+"/zh-hans/blog/churn-signal-agent/": [
+"6dc3f3ac6a",
+"2026-12-13"
+],
+"/zh-hans/blog/competitor-ad-monitoring-agent/": [
+"0ea8bcfb59",
+"2026-12-13"
+],
+"/zh-hans/blog/creator-vetting-agent/": [
+"c366349613",
+"2026-12-13"
+],
+"/zh-hans/blog/first-90-days-with-marketing-agents/": [
+"ead27c7cae",
+"2026-12-13"
 ],
 "/zh-hans/blog/future-marketing-org-agents/": [
 "739aad101b",
@@ -715,21 +1311,37 @@
 "979212ccdb",
 "2026-11-08"
 ],
+"/zh-hans/blog/marketing-engineer-vs-conductor/": [
+"6095d30dd3",
+"2026-12-13"
+],
 "/zh-hans/blog/what-is-agentic-marketing/": [
 "9c99ed4727",
 "2026-11-08"
 ],
 "/zh-hant/": [
-"50efd5d5da",
-"2026-11-08"
+"3d89c3e6ed",
+"2026-12-13"
 ],
 "/zh-hant/blog/": [
-"201fbe9f61",
-"2026-11-08"
+"a9eb0a898b",
+"2026-12-13"
+],
+"/zh-hant/blog/ai-agent-security-for-marketing-teams/": [
+"08f32b0a7f",
+"2026-12-13"
 ],
 "/zh-hant/blog/ai-agents-audience-research/": [
 "9af47c80f5",
 "2026-11-08"
+],
+"/zh-hant/blog/ai-agents-for-marketplace-sellers/": [
+"6d2b4a3c4a",
+"2026-12-13"
+],
+"/zh-hant/blog/ai-agents-in-marketing-2027-what-works/": [
+"8077ac9df4",
+"2026-12-13"
 ],
 "/zh-hant/blog/ai-creative-needs-a-human-edit/": [
 "827255a924",
@@ -739,9 +1351,33 @@
 "e4b84cf008",
 "2026-11-08"
 ],
+"/zh-hant/blog/ai-search-visibility-agent-audit/": [
+"7de86d4551",
+"2026-12-13"
+],
 "/zh-hant/blog/audit-trail-for-ai-agents/": [
 "4769335593",
 "2026-11-08"
+],
+"/zh-hant/blog/brand-monitoring-agents/": [
+"8a58740dc3",
+"2026-12-13"
+],
+"/zh-hant/blog/churn-signal-agent/": [
+"e9a81d4533",
+"2026-12-13"
+],
+"/zh-hant/blog/competitor-ad-monitoring-agent/": [
+"97ed8e42bc",
+"2026-12-13"
+],
+"/zh-hant/blog/creator-vetting-agent/": [
+"abe17ec4ce",
+"2026-12-13"
+],
+"/zh-hant/blog/first-90-days-with-marketing-agents/": [
+"75cff94234",
+"2026-12-13"
 ],
 "/zh-hant/blog/future-marketing-org-agents/": [
 "87ca78577c",
@@ -762,6 +1398,10 @@
 "/zh-hant/blog/human-in-the-loop-marketing/": [
 "5f6e06457d",
 "2026-11-08"
+],
+"/zh-hant/blog/marketing-engineer-vs-conductor/": [
+"8a2d297bea",
+"2026-12-13"
 ],
 "/zh-hant/blog/what-is-agentic-marketing/": [
 "5bc61c7d02",

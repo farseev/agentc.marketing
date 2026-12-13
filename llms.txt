@@ -17,10 +17,20 @@
 
 ## Key pages
 - [Home](https://agentc.marketing/): AgentC is an agentic-AI marketing agency: AI agents run research, creative and optimisation loops while human strategists own judgement and taste.
-- [Blog](https://agentc.marketing/blog/): ten articles
+- [Blog](https://agentc.marketing/blog/): twenty articles
 - [Brand guidelines](https://agentc.marketing/brand/)
 
 ## Articles
+- [AI agents in marketing going into 2027: what actually works](https://agentc.marketing/blog/ai-agents-in-marketing-2027-what-works/): Interest in AI agents for marketing keeps climbing. Which agent jobs are delivering for teams going into 2027, which are still hype, and how a human conductor keeps the work on brand.
+- [Marketing engineer or conductor? Who should run your AI agents](https://agentc.marketing/blog/marketing-engineer-vs-conductor/): Searches about the marketing engineer job title rose more than tenfold this quarter. How the marketing engineer and the agent conductor differ, why most teams need both skills, and how to split the work.
+- [AI agent security for marketing teams: permissions, data and trust](https://agentc.marketing/blog/ai-agent-security-for-marketing-teams/): Security stories dominated Singapore's trending searches this quarter, including AI apps and data breaches. What marketing teams should lock down before agents touch customer data, accounts or budgets.
+- [A competitor ad monitoring agent: using the Meta Ad Library without the scrolling](https://agentc.marketing/blog/competitor-ad-monitoring-agent/): Searches for the Meta Ads Library rose about 80% this quarter. How an agent can watch competitors' active ads each week, summarise what changed and leave the creative judgement to you.
+- [Brand monitoring agents: watching your reputation without drowning in alerts](https://agentc.marketing/blog/brand-monitoring-agents/): Searches for the best brand monitoring tools rose about 130% this quarter. How an agent can watch mentions, group them into issues and escalate only what a human needs to see.
+- [AI agents for marketplace sellers: listings, reviews and promotions](https://agentc.marketing/blog/ai-agents-for-marketplace-sellers/): Interest in TikTok Seller Center and Shopee seller programmes grew in Singapore this quarter. Where agents help marketplace sellers with listings, reviews and campaign calendars, and where a person must check.
+- [A creator vetting agent: shortlisting KOLs by what their followers say](https://agentc.marketing/blog/creator-vetting-agent/): In Singapore, searches for KOL marketing agencies broke out this quarter and influencer platform searches rose about 130%. How an agent can vet creators by their comments and history, not just follower counts.
+- [AI search visibility: an agent audit of how assistants describe your brand](https://agentc.marketing/blog/ai-search-visibility-agent-audit/): Searches for AI search visibility rose more than tenfold this quarter. How to use an agent to ask AI assistants about your category every month, record how they describe you and fix the gaps.
+- [A churn signal agent: listening for cancel intent before customers leave](https://agentc.marketing/blog/churn-signal-agent/): In Singapore, searches on how to cancel a marketplace VIP subscription jumped more than 4,000% this quarter. How an agent can spot cancel intent in support tickets, reviews and social posts, and route it to a person in time.
+- [Your first 90 days with marketing agents: a Q1 2027 plan](https://agentc.marketing/blog/first-90-days-with-marketing-agents/): Searches for new trends in digital marketing climb every December. A practical 90-day plan for teams starting with AI agents in Q1 2027: one job a month, clear owners and a measure for each.
 - [What is agentic marketing, and who conducts the agents?](https://agentc.marketing/blog/what-is-agentic-marketing/): Agentic marketing uses AI agents to run research, creative and optimisation loops. Here is how it works and why a human conductor still decides.
 - [Human-in-the-loop marketing: where to put the checkpoints](https://agentc.marketing/blog/human-in-the-loop-marketing/): Human-in-the-loop marketing only works if checkpoints sit in the right places. A practical map of what agents decide alone and what waits for a person.
 - [How to govern AI marketing agents: a one-page charter](https://agentc.marketing/blog/governing-ai-marketing-agents/): AI marketing agents need written rules before they need more autonomy. A one-page governance charter covering scope, data, approvals and accountability.
@@ -34,22 +44,22 @@
 
 ## Other languages
 
-- [简体中文](https://agentc.marketing/zh-hans/) · [blog](https://agentc.marketing/zh-hans/blog/) (10 articles translated)
-- [繁體中文](https://agentc.marketing/zh-hant/) · [blog](https://agentc.marketing/zh-hant/blog/) (10 articles translated)
-- [日本語](https://agentc.marketing/ja/) · [blog](https://agentc.marketing/ja/blog/) (10 articles translated)
-- [한국어](https://agentc.marketing/ko/) · [blog](https://agentc.marketing/ko/blog/) (10 articles translated)
-- [ไทย](https://agentc.marketing/th/) · [blog](https://agentc.marketing/th/blog/) (10 articles translated)
-- [Tiếng Việt](https://agentc.marketing/vi/) · [blog](https://agentc.marketing/vi/blog/) (10 articles translated)
-- [Bahasa Indonesia](https://agentc.marketing/id/) · [blog](https://agentc.marketing/id/blog/) (10 articles translated)
-- [Bahasa Melayu](https://agentc.marketing/ms/) · [blog](https://agentc.marketing/ms/blog/) (10 articles translated)
-- [हिन्दी](https://agentc.marketing/hi/) · [blog](https://agentc.marketing/hi/blog/) (10 articles translated)
-- [Filipino](https://agentc.marketing/fil/) · [blog](https://agentc.marketing/fil/blog/) (10 articles translated)
-- [Español](https://agentc.marketing/es/) · [blog](https://agentc.marketing/es/blog/) (10 articles translated)
-- [Français](https://agentc.marketing/fr/) · [blog](https://agentc.marketing/fr/blog/) (10 articles translated)
-- [Deutsch](https://agentc.marketing/de/) · [blog](https://agentc.marketing/de/blog/) (10 articles translated)
-- [Português](https://agentc.marketing/pt/) · [blog](https://agentc.marketing/pt/blog/) (10 articles translated)
-- [العربية](https://agentc.marketing/ar/) · [blog](https://agentc.marketing/ar/blog/) (10 articles translated)
-- [Русский](https://agentc.marketing/ru/) · [blog](https://agentc.marketing/ru/blog/) (10 articles translated)
+- [简体中文](https://agentc.marketing/zh-hans/) · [blog](https://agentc.marketing/zh-hans/blog/) (20 articles translated)
+- [繁體中文](https://agentc.marketing/zh-hant/) · [blog](https://agentc.marketing/zh-hant/blog/) (20 articles translated)
+- [日本語](https://agentc.marketing/ja/) · [blog](https://agentc.marketing/ja/blog/) (20 articles translated)
+- [한국어](https://agentc.marketing/ko/) · [blog](https://agentc.marketing/ko/blog/) (20 articles translated)
+- [ไทย](https://agentc.marketing/th/) · [blog](https://agentc.marketing/th/blog/) (20 articles translated)
+- [Tiếng Việt](https://agentc.marketing/vi/) · [blog](https://agentc.marketing/vi/blog/) (20 articles translated)
+- [Bahasa Indonesia](https://agentc.marketing/id/) · [blog](https://agentc.marketing/id/blog/) (20 articles translated)
+- [Bahasa Melayu](https://agentc.marketing/ms/) · [blog](https://agentc.marketing/ms/blog/) (20 articles translated)
+- [हिन्दी](https://agentc.marketing/hi/) · [blog](https://agentc.marketing/hi/blog/) (20 articles translated)
+- [Filipino](https://agentc.marketing/fil/) · [blog](https://agentc.marketing/fil/blog/) (20 articles translated)
+- [Español](https://agentc.marketing/es/) · [blog](https://agentc.marketing/es/blog/) (20 articles translated)
+- [Français](https://agentc.marketing/fr/) · [blog](https://agentc.marketing/fr/blog/) (20 articles translated)
+- [Deutsch](https://agentc.marketing/de/) · [blog](https://agentc.marketing/de/blog/) (20 articles translated)
+- [Português](https://agentc.marketing/pt/) · [blog](https://agentc.marketing/pt/blog/) (20 articles translated)
+- [العربية](https://agentc.marketing/ar/) · [blog](https://agentc.marketing/ar/blog/) (20 articles translated)
+- [Русский](https://agentc.marketing/ru/) · [blog](https://agentc.marketing/ru/blog/) (20 articles translated)
 
 ## FAQ
 - **What does AgentC actually do?** AgentC is a marketing agency where AI agents run the repetitive loops of research, creative production and campaign optimisation, and human strategists make the decisions. You get continuous output and monitoring from the agents, and a named strategist who owns judgement, brand fit and accountability for every material call.

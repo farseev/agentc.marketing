@@ -17,10 +17,20 @@
 
 ## Key pages
 - [Home](https://agentc.marketing/): AgentC is an agentic-AI marketing agency: AI agents run research, creative and optimisation loops while human strategists own judgement and taste.
-- [Blog](https://agentc.marketing/blog/): ten articles
+- [Blog](https://agentc.marketing/blog/): twenty articles
 - [Brand guidelines](https://agentc.marketing/brand/)
 
 ## Articles
+- [AI agents in marketing going into 2027: what actually works](https://agentc.marketing/blog/ai-agents-in-marketing-2027-what-works/): Interest in AI agents for marketing keeps climbing. Which agent jobs are delivering for teams going into 2027, which are still hype, and how a human conductor keeps the work on brand.
+- [Marketing engineer or conductor? Who should run your AI agents](https://agentc.marketing/blog/marketing-engineer-vs-conductor/): Searches about the marketing engineer job title rose more than tenfold this quarter. How the marketing engineer and the agent conductor differ, why most teams need both skills, and how to split the work.
+- [AI agent security for marketing teams: permissions, data and trust](https://agentc.marketing/blog/ai-agent-security-for-marketing-teams/): Security stories dominated Singapore's trending searches this quarter, including AI apps and data breaches. What marketing teams should lock down before agents touch customer data, accounts or budgets.
+- [A competitor ad monitoring agent: using the Meta Ad Library without the scrolling](https://agentc.marketing/blog/competitor-ad-monitoring-agent/): Searches for the Meta Ads Library rose about 80% this quarter. How an agent can watch competitors' active ads each week, summarise what changed and leave the creative judgement to you.
+- [Brand monitoring agents: watching your reputation without drowning in alerts](https://agentc.marketing/blog/brand-monitoring-agents/): Searches for the best brand monitoring tools rose about 130% this quarter. How an agent can watch mentions, group them into issues and escalate only what a human needs to see.
+- [AI agents for marketplace sellers: listings, reviews and promotions](https://agentc.marketing/blog/ai-agents-for-marketplace-sellers/): Interest in TikTok Seller Center and Shopee seller programmes grew in Singapore this quarter. Where agents help marketplace sellers with listings, reviews and campaign calendars, and where a person must check.
+- [A creator vetting agent: shortlisting KOLs by what their followers say](https://agentc.marketing/blog/creator-vetting-agent/): In Singapore, searches for KOL marketing agencies broke out this quarter and influencer platform searches rose about 130%. How an agent can vet creators by their comments and history, not just follower counts.
+- [AI search visibility: an agent audit of how assistants describe your brand](https://agentc.marketing/blog/ai-search-visibility-agent-audit/): Searches for AI search visibility rose more than tenfold this quarter. How to use an agent to ask AI assistants about your category every month, record how they describe you and fix the gaps.
+- [A churn signal agent: listening for cancel intent before customers leave](https://agentc.marketing/blog/churn-signal-agent/): In Singapore, searches on how to cancel a marketplace VIP subscription jumped more than 4,000% this quarter. How an agent can spot cancel intent in support tickets, reviews and social posts, and route it to a person in time.
+- [Your first 90 days with marketing agents: a Q1 2027 plan](https://agentc.marketing/blog/first-90-days-with-marketing-agents/): Searches for new trends in digital marketing climb every December. A practical 90-day plan for teams starting with AI agents in Q1 2027: one job a month, clear owners and a measure for each.
 - [What is agentic marketing, and who conducts the agents?](https://agentc.marketing/blog/what-is-agentic-marketing/): Agentic marketing uses AI agents to run research, creative and optimisation loops. Here is how it works and why a human conductor still decides.
 - [Human-in-the-loop marketing: where to put the checkpoints](https://agentc.marketing/blog/human-in-the-loop-marketing/): Human-in-the-loop marketing only works if checkpoints sit in the right places. A practical map of what agents decide alone and what waits for a person.
 - [How to govern AI marketing agents: a one-page charter](https://agentc.marketing/blog/governing-ai-marketing-agents/): AI marketing agents need written rules before they need more autonomy. A one-page governance charter covering scope, data, approvals and accountability.
@@ -51,6 +61,422 @@
 
 
 # Full articles
+
+
+# AI agents in marketing going into 2027: what actually works
+URL: https://agentc.marketing/blog/ai-agents-in-marketing-2027-what-works/ · Published 2026-12-13
+
+Going into 2027, AI agents work best in marketing on bounded, repeatable jobs with a clear check: research summaries, reporting, monitoring, variant drafting and routine operations. They still struggle with judgement calls such as positioning, sensitive messages and anything where being wrong is expensive. The teams getting value treat agents as players in an orchestra, with a named human conductor who sets the brief and approves what goes out.
+
+## What is the signal?
+
+Searches around AI in marketing kept rising through late 2026. On Google Trends, searches about the marketing engineer job title grew more than tenfold this quarter, "how to use chatgpt for marketing" rose about 80%, and in Singapore "artificial intelligence" sat among the top trending technology searches. Teams have moved past asking whether to use agents. They are asking which jobs to give them.
+
+## Which agent jobs are delivering?
+
+- **Research digests:** agents that read listening data, reviews and reports and return one page of tensions, with sources linked.
+
+- **Reporting:** pulling numbers from several platforms into one view every Monday, with a short written summary a person checks.
+
+- **Monitoring:** watching brand mentions, competitor ads or AI answers and escalating only what needs a human.
+
+- **Variant drafting:** producing many first drafts of headlines or captions so a person can pick and edit.
+
+- **Operations:** tagging, renaming, building UTM links and other tidy work nobody enjoys.
+
+## Where is it still hype?
+
+Fully autonomous campaigns, agents that "own" a brand voice, and anything that sends messages to customers without review. These fail in quiet ways: an off-tone reply, an invented statistic, a promotion that clashes with a customer complaint. We explain why the last step stays human in [human-in-the-loop marketing](https://agentc.marketing/blog/human-in-the-loop-marketing/).
+
+> An agent is a fast player. It is not the conductor.
+
+## What does a worked example look like?
+
+A regional consumer brand gave three agents three jobs: a research agent that summarised listening data each week, a reporting agent that built the Monday performance page, and a drafting agent that produced caption variants. One marketer conducted all three, approving each output in under an hour. The team stopped spending Monday mornings on spreadsheets and started spending them on the one decision that week that mattered.
+
+## How should a team start?
+
+Pick one job that is repetitive, has a clear right answer and is cheap to check. Write a brief, set a checkpoint, name an owner and measure the time saved. Our template is in [how to brief AI agents](https://agentc.marketing/blog/how-to-brief-ai-agents/). For the research layer, our agents run on [SOMIN](https://somin.ai/), which keeps every insight linked to the real posts behind it.
+
+## FAQ
+
+- **What are AI agents in marketing?** Software that takes a goal, works through steps on its own and returns a result, such as a research summary, a report or a set of drafts, usually with a human approving the output.
+- **Can AI agents run a whole campaign?** Not safely on their own. They can do much of the research, drafting and reporting, but positioning, approvals and customer-facing messages still need a human conductor.
+- **Which agent job should a team try first?** A repetitive job with a clear right answer that is cheap to check, such as weekly reporting or a research digest.
+
+
+# Marketing engineer or conductor? Who should run your AI agents
+URL: https://agentc.marketing/blog/marketing-engineer-vs-conductor/ · Published 2026-12-13
+
+A marketing engineer builds and maintains the system that agents run on: connections to data, automations, prompts and checks. A conductor decides what the agents should play: the brief, the audience, the boundaries and the final yes. In small teams one person often does both. As agent work grows, the roles split, because building reliable pipes and making brand judgements are different skills.
+
+## What is the signal?
+
+On Google Trends, searches about "marketing engineer job title trends" rose by more than 1,300% this quarter, and job listings increasingly ask marketers to automate workflows and build with AI tools. At AgentC we have used the word conductor for the human who directs agents. The two ideas are related, but they are not the same job.
+
+## What does the marketing engineer do?
+
+- Connects ad platforms, CRM, analytics and listening data so agents can read them.
+
+- Builds the automations, prompt chains and review steps.
+
+- Handles permissions, logging and what must never be automated.
+
+- Fixes things when a platform changes and a pipeline breaks.
+
+## What does the conductor do?
+
+- Writes the brief: purpose, audience, boundaries and what good looks like.
+
+- Reviews agent output and decides what goes out.
+
+- Feeds repeated corrections back into the brief.
+
+- Owns the result in front of the client or the business.
+
+We describe the conductor's checkpoints in [human-in-the-loop marketing](https://agentc.marketing/blog/human-in-the-loop-marketing/).
+
+> The engineer makes sure the orchestra can play. The conductor decides what it plays.
+
+## What does a worked example look like?
+
+A ten-person agency in Singapore had one strategist who taught herself automation. She built every agent and also approved every output, and she became the bottleneck. The agency split the work: she kept the engineering, and two account leads became conductors for their own clients, each with a shared brief template. Output per week roughly doubled, and the approvals stopped waiting in one inbox.
+
+## Which one should a team hire first?
+
+If nobody can connect your data, start with engineering skills; agents without data guess. If you have pipes but output keeps drifting off brand, you need conducting skills. Our sister community [Marketing Mondays](https://mondays.marketing/blog/the-marketing-engineer-role/) wrote about why the marketing engineer title is trending, and the [future marketing org](https://agentc.marketing/blog/future-marketing-org-agents/) piece shows where both roles sit.
+
+## FAQ
+
+- **What is a marketing engineer?** A marketer who builds systems: connecting data, tools and AI agents so campaigns, reporting and research run with less manual work.
+- **What is an AI agent conductor?** The human who directs agents: writes the brief, sets boundaries, reviews the output and makes the final decision on what goes out.
+- **Can one person be both?** Yes, especially in small teams. As agent work grows, the roles usually split because building systems and making brand judgements are different skills.
+
+
+# AI agent security for marketing teams: permissions, data and trust
+URL: https://agentc.marketing/blog/ai-agent-security-for-marketing-teams/ · Published 2026-12-13
+
+Marketing agents should get the least access that lets them do their job: read-only data where possible, no ability to spend money or message customers without a human approving, separate accounts with logged actions, and no personal data in tools that are not approved for it. Treat every agent like a new contractor on day one, and widen access only when its work has earned trust.
+
+## What is the signal?
+
+Through late 2026, Singapore's trending searches were full of security terms: hackers, zero-day vulnerabilities, SIM binding, and stories about AI apps and data breaches. Customers and regulators are paying attention. A marketing agent with broad access to ad accounts, a CRM and a customer inbox is exactly the kind of tool that needs guardrails before it is switched on.
+
+## What should agents never do alone?
+
+- **Spend money:** changing budgets or bids without a human approving.
+
+- **Message customers:** sending emails, replies or SMS that nobody has reviewed.
+
+- **Move personal data:** copying customer records into tools without approved settings.
+
+- **Change access:** creating users, keys or permissions.
+
+## How should permissions be set?
+
+Start read-only. Give each agent its own account rather than a shared login, so every action is logged and can be traced. Separate the agent that reads data from the one that drafts, and keep both away from publishing. We go deeper on traceability in [an audit trail for AI agents](https://agentc.marketing/blog/audit-trail-for-ai-agents/).
+
+> Give an agent the access you would give a new contractor on their first day, not the keys to the building.
+
+## What does a worked example look like?
+
+A fintech marketing team wanted an agent to draft replies to social comments. Instead of connecting it to the brand account, the team gave it read access to comments and a drafts folder. A community manager approved each reply. Two months in, the agent had drafted thousands of replies, none had gone out unreviewed, and when a scam wave copied the brand, the team could show exactly what the real account had and had not sent.
+
+## What about customer trust?
+
+Security is also a marketing message. Customers in a high-scam year want to know you will never ask for passwords by message and that your official channels are consistent. Our sister community [Marketing Mondays](https://mondays.marketing/blog/marketing-in-a-low-trust-year/) covers how to make real messages easy to verify. For the rules agents should follow, see [governing AI marketing agents](https://agentc.marketing/blog/governing-ai-marketing-agents/).
+
+## FAQ
+
+- **Is it safe to give an AI agent access to our ad accounts?** Only with limits: read-only access by default, its own logged account, and human approval for any change to budgets, bids or live ads.
+- **Can agents handle customer personal data?** Only in tools and settings your organisation has approved for that data. Where possible, give agents anonymised or aggregated data instead.
+- **How do we know what an agent did?** Give each agent its own account and keep logs of every action and output, so any change can be traced back to a run and a human approval.
+
+
+# A competitor ad monitoring agent: using the Meta Ad Library without the scrolling
+URL: https://agentc.marketing/blog/competitor-ad-monitoring-agent/ · Published 2026-12-13
+
+A competitor ad monitoring agent checks public ad libraries, such as Meta's Ad Library, on a schedule, records which ads are new, which have stopped and what themes, offers and formats they use, and sends a short weekly summary. It saves hours of scrolling. The judgement about what to copy, what to avoid and where the whitespace is should stay with a person.
+
+## What is the signal?
+
+On Google Trends, searches for "meta ads library" rose about 80% this quarter. Marketers are checking what competitors run before planning their own campaigns. Done by hand, that means scrolling through hundreds of ads, taking screenshots and forgetting what was there last month.
+
+## What should the agent track?
+
+- New ads launched and ads that stopped since last week.
+
+- Recurring offers, prices and promotions.
+
+- Themes and audience tensions the ads lean on.
+
+- Formats: video, carousel, static, creator-led.
+
+- How long ads run, since long-running ads often signal winners.
+
+## What should stay human?
+
+Deciding what it means. An agent can tell you three competitors all switched to price-led ads. It cannot tell you whether to follow, which may make you one more voice in a crowd. That is the trap we describe in [AI optimisation beyond vanity metrics](https://agentc.marketing/blog/ai-optimisation-beyond-vanity-metrics/): copying what is visible is not the same as finding what works for you.
+
+> The agent tells you what changed. You decide whether it matters.
+
+## What does a worked example look like?
+
+A skincare brand set up a weekly agent run on five competitors. The Friday summary showed one rival had kept the same ingredient-education video live for three months while rotating everything else. The team took that as a sign of a working message, did not copy the video, and instead tested its own explainer on the same customer question. It became their best-performing ad of the quarter.
+
+## How do you set it up?
+
+Start with a short list of competitors, a fixed weekly schedule and a summary template with the same headings every time. Keep screenshots and links so anyone can check the source. For a deeper read of competitor creative, our sister brand [FMedia Marketing](https://fmedia.marketing/) writes about judging ads by what they return, and [SOMIN](https://somin.ai/) analyses competitor content against audience tensions.
+
+## FAQ
+
+- **What is the Meta Ad Library?** A public, searchable database of ads currently running across Meta's platforms, which anyone can use to see the active ads of a page.
+- **Can an agent tell us which competitor ads perform best?** Not directly. It can flag signals such as how long an ad has run, but performance data stays private to the advertiser.
+- **How often should competitor ads be checked?** Weekly is enough for most brands. A fixed schedule and the same summary format make changes easy to spot.
+
+
+# Brand monitoring agents: watching your reputation without drowning in alerts
+URL: https://agentc.marketing/blog/brand-monitoring-agents/ · Published 2026-12-13
+
+A brand monitoring agent watches mentions of your brand across social, news, reviews and forums, groups them into issues rather than single posts, scores how fast each is growing and how serious it is, and escalates only the few that need a person. Most of the value is in what it filters out. A human still decides how and whether to respond.
+
+## What is the signal?
+
+On Google Trends, searches for "best brand monitoring tools" rose about 130% this quarter and "brand reputation monitoring" about 70%. In a year of scams and fast-moving stories, teams want to know about a problem before it reaches the boss's phone.
+
+## Why do most alert setups fail?
+
+They alert on every mention. A busy brand gets thousands a day, so the alerts become noise and people mute them. Then the one that mattered is missed. Good monitoring is less about seeing everything and more about seeing the right three things.
+
+## What should the agent do?
+
+- **Group:** cluster mentions about the same issue, such as a delivery delay or a fake promotion.
+
+- **Score:** rate each issue by growth, reach and severity.
+
+- **Escalate:** notify a named person only when an issue crosses an agreed threshold.
+
+- **Summarise:** send a daily digest of everything else.
+
+> Monitoring is not about hearing everything. It is about hearing the right thing early.
+
+## What does a worked example look like?
+
+A food delivery brand had alerts set on its name and got more than two thousand a day. It replaced them with an agent that grouped mentions into issues. On a Saturday, the agent flagged a small but fast-growing cluster: a fake voucher page using the brand's logo. The on-call marketer posted a warning and reported the page within the hour. Under the old setup, it would have been one alert among thousands.
+
+## What should stay human?
+
+The response. Whether to reply, apologise, stay quiet or escalate to legal is a judgement about tone and risk. Agents can draft options; a person chooses. For the listening side, our sister brand [Somonitor](https://somonitor.ai/) explains the difference between social listening and monitoring, and our piece on [AI agents and audience research](https://agentc.marketing/blog/ai-agents-audience-research/) covers turning mentions into insight.
+
+## FAQ
+
+- **What is brand monitoring?** Tracking what is said about a brand across social media, news, reviews and forums so a team can spot issues and opportunities early.
+- **How is a monitoring agent different from alerts?** Alerts fire on every mention. An agent groups mentions into issues, scores them and escalates only the ones that need a person.
+- **Should an agent reply to negative mentions?** It can draft options, but a person should decide and approve any public response, because tone and risk matter.
+
+
+# AI agents for marketplace sellers: listings, reviews and promotions
+URL: https://agentc.marketing/blog/ai-agents-for-marketplace-sellers/ · Published 2026-12-13
+
+For marketplace sellers, agents are most useful on volume work: drafting and translating product listings, summarising reviews into product fixes, tracking competitor prices and preparing campaign calendars around marketplace sale days. Prices, claims and anything that touches a live promotion still need a person to check, because a single mistake can sell stock at the wrong price.
+
+## What is the signal?
+
+In Singapore this quarter, searches for "tiktok seller center" rose about 60% and interest in Shopee's seller programmes broke out. More small brands are selling on marketplaces, and the work scales quickly: hundreds of listings, thousands of reviews and a sale day every month.
+
+## Where do agents help?
+
+- **Listings:** first drafts of titles, bullet points and descriptions in several languages, built from your product facts.
+
+- **Reviews:** weekly summaries of what buyers praise and complain about, grouped by product.
+
+- **Prices:** tracking competitor prices and stock so a person can decide whether to react.
+
+- **Calendars:** preparing promotion plans around the marketplace's big sale days.
+
+## Where must a person check?
+
+Anything that changes what a customer pays or believes. A wrong price, an invented claim such as "dermatologist approved" or a mistranslated size can cost money and trust in hours. The rule we use is simple: agents draft, people publish. We explain the checkpoint in [human-in-the-loop marketing](https://agentc.marketing/blog/human-in-the-loop-marketing/).
+
+> Let the agent write the hundredth listing. Let a person check the price.
+
+## What does a worked example look like?
+
+A home-fragrance seller listed 140 products across two marketplaces. An agent drafted listings in English, Chinese and Malay from a product fact sheet, and a team member checked each one. A separate agent summarised reviews every Monday. In the first month, it spotted that several buyers called one candle "too small for the photo". The seller added a size comparison image, and complaints about that product fell away.
+
+## How should a seller start?
+
+Begin with review summaries: they are read-only, low risk and quickly useful. Then move to listing drafts with a human check. For subscription-style offers on marketplaces, our sister community [Marketing Mondays](https://mondays.marketing/blog/subscription-fatigue-what-cancel-searches-tell-marketers/) wrote about what cancel searches reveal, and our [audit trail](https://agentc.marketing/blog/audit-trail-for-ai-agents/) piece explains how to keep track of what agents changed.
+
+## FAQ
+
+- **Can AI write marketplace product listings?** Yes, as first drafts built from accurate product facts. A person should check every listing before it goes live, especially prices, sizes and claims.
+- **How can agents help with marketplace reviews?** By summarising reviews each week into what buyers like and dislike, so the team can fix products, photos and descriptions.
+- **Should an agent change prices automatically?** It is safer for agents to track and recommend price changes and for a person to approve them, because mistakes can be costly.
+
+
+# A creator vetting agent: shortlisting KOLs by what their followers say
+URL: https://agentc.marketing/blog/creator-vetting-agent/ · Published 2026-12-13
+
+A creator vetting agent reads a shortlist of creators' recent posts and comments, then reports what their followers talk about, how often they ask questions or report buying, past controversies, undisclosed ads and audience fit. It turns a vanity list into an evidence-based shortlist. The final choice, the relationship and the brief stay with a person.
+
+## What is the signal?
+
+In Singapore, Google Trends recorded breakout interest in KOL marketing agencies this quarter, and worldwide searches for "best influencer marketing platforms" rose about 130%. Budgets are moving to creators, and brands want a better way to choose them than follower counts and media kits.
+
+## What should the agent check?
+
+- **Comment quality:** do followers ask questions, share experiences and report buying, or just post emojis?
+
+- **Audience fit:** do the comments come from the people you sell to?
+
+- **History:** past controversies, brand clashes and sudden follower spikes.
+
+- **Disclosure:** whether sponsored posts are clearly labelled.
+
+- **Consistency:** whether the creator's topics match your category over months.
+
+## What should stay human?
+
+Choosing, briefing and the relationship. An agent can tell you a creator's followers trust their skincare advice. It cannot tell you whether the creator will be good to work with or care about your product. We cover why the human link matters in [human connection in automated marketing](https://agentc.marketing/blog/human-connection-automated-marketing/).
+
+> Follower counts tell you who might see a post. Comments tell you who might believe it.
+
+## What does a worked example look like?
+
+A supplement brand gave an agent a list of 40 creators. The agent read three months of comments for each and ranked them by how often followers asked product questions or mentioned buying. Two of the biggest names dropped down the list: their comments were mostly praise for their looks. Eight mid-sized creators with question-heavy comments became the shortlist, and the campaign's code redemptions beat the previous year's celebrity post.
+
+## How do you brief the creators you pick?
+
+Give each one a real audience question to answer, not a script. Our sister community [Marketing Mondays](https://mondays.marketing/blog/influencer-marketing-trends-2027/) decoded five influencer trends for 2027, and our sister brand [Somonitor](https://somonitor.ai/) writes about vetting creators with listening data. For the brief itself, see [how to brief AI agents](https://agentc.marketing/blog/how-to-brief-ai-agents/); the same principles apply to people.
+
+## FAQ
+
+- **What is a KOL?** A key opinion leader: a creator or expert whose audience trusts their recommendations. The term is common in Asian marketing.
+- **How can AI help choose influencers?** By reading creators' recent comments and history to show audience fit, trust signals and risks, so the shortlist is based on evidence.
+- **Is follower count still useful?** It tells you potential reach, but comment quality and audience fit are better predictors of whether a creator's followers will act.
+
+
+# AI search visibility: an agent audit of how assistants describe your brand
+URL: https://agentc.marketing/blog/ai-search-visibility-agent-audit/ · Published 2026-12-13
+
+An AI search visibility audit asks several AI assistants the questions your buyers ask, records whether and how your brand appears, notes which sources the answers cite and repeats the run every month. An agent can do the asking and recording. A person decides what to fix, usually clearer facts on your own site, better third-party coverage and consistent product names.
+
+## What is the signal?
+
+On Google Trends, searches for "ai search visibility" rose by more than 1,100% this quarter. In Singapore, searches about how to get rid of AI Overviews also jumped, which shows how visible AI answers have become. Buyers increasingly ask an assistant before they search, and many brands have no idea what those assistants say about them.
+
+## How does the audit work?
+
+- Write twenty questions your buyers really ask, from listening data and sales calls.
+
+- Have an agent ask each question to several AI assistants.
+
+- Record whether your brand appears, how it is described and which sources are cited.
+
+- Compare with competitors on the same questions.
+
+- Repeat monthly and track the changes.
+
+## What do you fix?
+
+Usually three things: unclear or missing facts on your own site, thin coverage from credible third parties, and inconsistent names for your products. AI answers draw on what is written about you, so the fixes are often old-fashioned clarity. Our sister brand [SNMRush](https://snmrush.com/) goes deeper on generative engine optimisation.
+
+> You cannot improve how assistants describe you until you know what they say.
+
+## What does a worked example look like?
+
+A B2B software company ran the audit and found that two of three assistants described it using a product name it had retired a year earlier. The cited source was an old comparison article. The team updated its own product pages with clear, current facts and asked the comparison site to update its listing. Two monthly runs later, the old name had disappeared from most answers.
+
+## What should stay human?
+
+Deciding which answers matter and what to change. Answers vary between runs, so look for patterns rather than single responses, and never try to trick assistants with misleading content. We explain why traceable work matters in [an audit trail for AI agents](https://agentc.marketing/blog/audit-trail-for-ai-agents/), and our sister lab [GPT5 Marketing](https://gpt5.marketing/) explores how AI answers are changing search.
+
+## FAQ
+
+- **What is AI search visibility?** How often and how accurately a brand appears in answers from AI assistants and AI search features when people ask about its category.
+- **How do you measure AI search visibility?** Ask a fixed set of buyer questions to several assistants on a schedule, and record whether your brand appears, how it is described and which sources are cited.
+- **How can a brand improve how AI describes it?** Publish clear, current facts on its own site, earn coverage from credible third parties and keep product names consistent everywhere.
+
+
+# A churn signal agent: listening for cancel intent before customers leave
+URL: https://agentc.marketing/blog/churn-signal-agent/ · Published 2026-12-13
+
+A churn signal agent reads support tickets, reviews, chat logs and public posts for signs that a customer wants to leave, such as asking how to cancel, complaining about renewals or comparing prices. It groups these signals, flags accounts at risk and routes them to a person who can help. The human conversation is what keeps the customer; the agent makes sure it happens in time.
+
+## What is the signal?
+
+In Singapore, Google Trends recorded searches for "how to cancel shopee vip subscription" rising by more than 4,000% in late 2026. People are auditing their subscriptions. Most customers signal they are unhappy long before they cancel: in a support ticket, a review or a frustrated post. The problem is that nobody reads all of them.
+
+## What should the agent look for?
+
+- Direct cancel intent: "how do I cancel", "stop my renewal".
+
+- Value doubts: "not using it", "not worth it anymore".
+
+- Renewal surprise: complaints about unexpected charges.
+
+- Comparison: mentions of a cheaper alternative.
+
+- Repeated problems: the same issue raised more than once.
+
+## What should it do with them?
+
+Group signals by customer, score the risk and route high-risk accounts to a named person with a short summary. For customers the brand cannot identify, such as public posts, it should group the reasons so the product team can fix the cause. We explain why the final step stays human in [human connection in automated marketing](https://agentc.marketing/blog/human-connection-automated-marketing/).
+
+> The agent finds the customer who is about to leave. A person gives them a reason to stay.
+
+## What does a worked example look like?
+
+A software subscription business pointed an agent at its support inbox and app reviews. Within weeks it found that many cancel-intent messages mentioned the same confusing billing page. The team rewrote the page, added a renewal reminder and asked the success team to call the highest-risk accounts flagged each week. Cancellations among flagged accounts fell, and billing complaints dropped sharply.
+
+## What must the agent never do?
+
+Block or delay a cancellation, or send pressure messages on its own. Trapping customers turns a lost subscription into a public complaint. Our sister community [Marketing Mondays](https://mondays.marketing/blog/subscription-fatigue-what-cancel-searches-tell-marketers/) covers how to keep members by making exits easy and value visible. For listening across channels, see [AI agents and audience research](https://agentc.marketing/blog/ai-agents-audience-research/).
+
+## FAQ
+
+- **What is a churn signal?** Any sign that a customer may leave, such as asking how to cancel, complaining about renewals or saying they no longer use the product.
+- **Can AI predict customer churn?** It can flag customers who show signs of leaving, based on what they say and do. A person should then decide how to help.
+- **Should a retention agent contact customers automatically?** It is better for the agent to route at-risk customers to a person, who can have a genuine conversation rather than send pressure messages.
+
+
+# Your first 90 days with marketing agents: a Q1 2027 plan
+URL: https://agentc.marketing/blog/first-90-days-with-marketing-agents/ · Published 2026-12-13
+
+A sensible first 90 days with marketing agents gives each month one job: in January, a read-only research or reporting agent; in February, a drafting agent with a human edit; in March, a monitoring agent that escalates to a named person. Each job gets an owner, a brief, a checkpoint and a measure of time saved or quality gained. By April you know what works for your team, with evidence.
+
+## What is the signal?
+
+Every December, searches for "new trends in digital marketing" climb as teams build next year's plans. This year they rose about 180% on Google Trends, alongside fast-growing searches about AI search visibility and the marketing engineer role. Many teams plan to "start with agents" in 2027. Few have a plan for how.
+
+## Month one: a read-only job
+
+Start with an agent that only reads: a weekly research digest from listening data, or a Monday reporting page. Nothing it produces reaches a customer, so mistakes are cheap. Measure the hours saved and how often the human check finds an error.
+
+## Month two: a drafting job
+
+Add an agent that drafts: caption variants, email subject lines or listing copy. Every draft goes through a human edit. Track how much of each draft survives the edit; that tells you how good your brief is. Our template is in [how to brief AI agents](https://agentc.marketing/blog/how-to-brief-ai-agents/).
+
+## Month three: a monitoring job
+
+Add an agent that watches and escalates: brand mentions, competitor ads or AI answers about your category. Agree the threshold for escalation and name the person who receives it.
+
+> One job a month, with an owner and a measure, beats ten agents nobody is responsible for.
+
+## What does a worked example look like?
+
+A consumer brand followed this plan in a previous quarter. The January reporting agent saved about five hours a week. The February drafting agent produced usable captions about half the time, which led the team to rewrite its brief and lift that rate. The March monitoring agent caught a fake promotion within an hour. In April, the team expanded the two agents with the clearest results and dropped a fourth idea that had no owner.
+
+## What should be in place before January?
+
+Access rules, named owners and a simple log of what each agent does. See [governing AI marketing agents](https://agentc.marketing/blog/governing-ai-marketing-agents/) for the rules. Our sister community [Marketing Mondays](https://mondays.marketing/blog/planning-q1-2027-from-december-signals/) shares five December signals for Q1 planning, and [SOMIN for agencies](https://somin.ai/somin-for-agencies/) shows how research feeds agent briefs.
+
+## FAQ
+
+- **How should a marketing team start with AI agents?** With one low-risk, read-only job such as a research digest or weekly report, with a named owner, a brief and a measure of time saved.
+- **How many agents should we launch at once?** One at a time. Adding one job a month makes it clear what works and keeps someone responsible for each agent.
+- **How do we measure whether a marketing agent works?** Track hours saved, how often the human check finds errors and how much of each draft survives the edit.
 
 
 # What is agentic marketing, and who conducts the agents?
